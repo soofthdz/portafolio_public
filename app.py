@@ -19,3 +19,4 @@ CL01 = Cliente("Ana Lopez", 2000)
 CR01 = Credito(1000, 0.10)
 CL01.asignar_creditos(CR01) 
 print(CL01.creditos[0])
+
